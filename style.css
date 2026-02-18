@@ -1,0 +1,284 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =====================
+   MAIN HERO SECTION
+===================== */
+.main {
+  position: relative;
+  min-height: 80vh;
+  background-image: url(//assets.nflxext.com/ffe/siteui/vlv3/a92a67ee-cd07-46a8-8354-c431a96a97b0/web/IN-en-20251103-TRIFECTA-perspective_8a65e995-9926-414c-83c5-f7cc9af10871_large.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.main .box {
+  position: absolute;
+  inset: 0;
+  background-color: black;
+  opacity: 0.45;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+nav {
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav img {
+  width: 130px;
+}
+
+nav span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.Eng {
+  background: transparent;
+  color: white;
+  border: 1px solid #aaa;
+  padding: 4px 10px;
+  
+  border-radius: 4px;
+  font-size: 13px;
+
+  line-height: 1;
+  cursor: pointer;
+  width: 132px;
+  height: 27px;
+}
+.Eng img{
+  height: 12px;
+  width: 12px;
+  
+  gap: 2px;
+}
+
+.Eng {
+  background: transparent;
+  color: white;
+  border: 1px solid #aaa;
+  padding: 4px 10px;
+  /* 🔥 smaller */
+  border-radius: 4px;
+  font-size: 13px;
+  /* 🔥 Netflix-like */
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* =====================
+   HERO CONTENT
+===================== */
+.hero {
+  position: relative;
+  z-index: 10;
+  min-height: calc(80vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 0 20px;
+}
+
+.hero span:first-child,
+.hero span:nth-child(2) {
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 700;
+}
+
+.hero p {
+  max-width: 600px;
+}
+
+.hero input {
+  width: min(400px, 90%);
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.get {
+  background: red;
+  border: none;
+  color: white;
+  padding: 14px 28px;
+  font-size: 18px;
+  border-radius: 5px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* =====================
+   DIVIDER
+===================== */
+.Divide {
+  width: 100%;
+  height: 10px;
+  background: #333;
+}
+
+/* =====================
+   TRENDING SECTION
+===================== */
+.S1 {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.S1 section {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+}
+
+.S1 img {
+  width: 160px;
+  border-radius: 12px;
+  border: 1px solid #555;
+}
+
+/* =====================
+   FEATURES / CARDS
+===================== */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.container .h1 {
+  grid-column: 1 / -1;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.Box {
+  background: linear-gradient(135deg, #1a1e3f, #1f1120);
+  border-radius: 10px;
+  padding: 20px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.Box h3 {
+  font-size: 20px;
+}
+
+.Box p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.Box svg {
+  align-self: flex-end;
+}
+
+/* =====================
+   FAQ SECTION
+===================== */
+.container2 {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.Line {
+  background: #3e3d3d;
+  padding: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* =====================
+   LAST CTA
+===================== */
+.last {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.last input {
+  width: min(400px, 90%);
+  padding: 14px;
+  border-radius: 5px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.get2 {
+  background: red;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 18px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+/* =====================
+   MOBILE FIXES
+===================== */
+@media (max-width: 768px) {
+
+  .Eng,
+  .Sign {
+    width: auto;
+    /* 🔥 very important */
+    padding: 4px 10px;
+    font-size: 12px;
+  }
+}
